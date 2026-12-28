@@ -2,6 +2,7 @@
 title: "Startup life and my mental health"
 description: "Early stage startup life is tough. You can go from a Monday high of things are going great to a Friday low of things are on fire, even if objectively, not much changes. In this post, I reflect on my personal struggles and how things compare to my previous jobs."
 cover: /assets/blog/the-impact-of-startup-life-on-my-mental-health/cover.jpg
+starred: true
 original: https://www.eesel.app/blog/keeping-it-real-startup-life-and-my-mental-health
 ---
 

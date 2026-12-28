@@ -32,6 +32,7 @@ nav a{text-decoration-color:currentColor}
 .posts{list-style:none;margin:0;padding:0}
 .posts li{display:flex;align-items:center;gap:16px;padding:7px 0;line-height:1.4}
 .posts img{flex:none;border-radius:6px}
+.star{color:#e0a526;font-size:.85em}
 .posts time{flex:none;margin-left:auto;font-size:14px;font-variant-numeric:tabular-nums}
 
 .cover{display:block;width:100%;height:auto;margin:0 0 28px;border-radius:10px}
@@ -60,7 +61,7 @@ nav a{text-decoration-color:currentColor}
 @media(max-width:660px){
   .posts li{display:grid;grid-template-columns:44px 1fr;gap:0 12px;font-size:15px;letter-spacing:-.015em}
   .posts img{grid-row:1/3}
-  .posts a{justify-self:start}
+  .posts .t{justify-self:start}
   .posts time{margin-left:0;font-size:13px}
   .page{padding-top:40px}
   .home{padding-top:24px}

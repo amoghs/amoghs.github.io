@@ -1,0 +1,18 @@
+---
+layout: page
+permalink: /notes/
+title: Notes
+description: Things I’ve written.
+---
+{% assign new = site.posts | where_exp: "p", "p.original == nil" %}
+{% assign old = site.posts | where_exp: "p", "p.original" %}
+{% if new.size > 0 %}
+<ul class="posts">
+{% for p in new %}<li>{% if p.cover %}<img src="{{ p.cover | replace: '.jpg', '-thumb.jpg' }}" alt="" width="44" height="44" loading="lazy">{% endif %}<span class="t"><a href="{{ p.url }}">{{ p.title }}</a>{% if p.starred %} <span class="star" role="img" aria-label="Favourite" title="One of my favourites">★</span>{% endif %}</span><time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %Y" }}</time></li>
+{% endfor %}</ul>
+{% endif %}
+<h2>Old notes</h2>
+<p class="old">From 2021 and 2022, when I was building eesel.app. ★ marks my favourites.</p>
+<ul class="posts">
+{% for p in old %}<li>{% if p.cover %}<img src="{{ p.cover | replace: '.jpg', '-thumb.jpg' }}" alt="" width="44" height="44" loading="lazy">{% endif %}<span class="t"><a href="{{ p.url }}">{{ p.title }}</a>{% if p.starred %} <span class="star" role="img" aria-label="Favourite" title="One of my favourites">★</span>{% endif %}</span><time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %Y" }}</time></li>
+{% endfor %}</ul>

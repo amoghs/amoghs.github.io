@@ -2,7 +2,7 @@
 
 Plain Jekyll site. GitHub Pages builds it on every push to `master`, so there is no build step.
 
-**New blog post:** add `_posts/YYYY-MM-DD-some-slug.md`:
+**New note:** add `_posts/YYYY-MM-DD-some-slug.md`:
 
 ```
 ---
@@ -14,6 +14,8 @@ cover: /assets/blog/some-slug/cover.jpg   # optional, 1400x788, plus a 160x160 c
 Write in markdown.
 ```
 
-It shows up at `/blog/some-slug/`. Posts with an `original:` link are the old eesel ones and are listed under "Old posts".
+It shows up at `/notes/some-slug/`. Posts with an `original:` link are the old eesel ones and are listed under "Old notes".
 
 **Resume:** edit `resume.html`, and replace `amogh-sarda-resume.pdf`.
+
+**Star a favourite:** add `starred: true` to the note's front matter.

@@ -23,7 +23,7 @@ You can split these milestones by activities like product, marketing and so on.
 
 ## 2\. Record actuals and targets
 
-List out your core metrics and their breakdowns. Actuals are the state of the world today. Targets are estimates of how you expect things to change. It's really important to capture things in a holistic way, and we've covered [how to use growth accounting to do this before](/blog/your-metrics-belong-in-a-system/).
+List out your core metrics and their breakdowns. Actuals are the state of the world today. Targets are estimates of how you expect things to change. It's really important to capture things in a holistic way, and we've covered [how to use growth accounting to do this before](/notes/your-metrics-belong-in-a-system/).
 
 ![Actuals and Targets](/assets/blog/track-your-path-to-default-alive/actuals-and-target.webp)
 

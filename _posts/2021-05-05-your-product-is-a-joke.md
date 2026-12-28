@@ -2,6 +2,7 @@
 title: "Your product is a joke"
 description: "The rules that help make good improv comedy can surprisingly help make good product too. Let's run through interesting parallels between the two, and how you can apply some lessons from improv to build better product."
 cover: /assets/blog/your-product-is-a-joke/cover.jpg
+starred: true
 original: https://www.eesel.app/blog/your-product-is-a-joke
 ---
 
