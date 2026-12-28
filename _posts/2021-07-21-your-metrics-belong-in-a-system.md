@@ -2,6 +2,7 @@
 title: "Your metrics belong in a system"
 description: "It's reasonable to look at obvious metrics to start - daily active, monthly churn, retention curves. This starts okay, but soon enough definitions pile up and make a mess, and you can be left oblivious to grave problems. You need to first make a map - a system of metrics - before you navigate your data. Take a step back, and build confident foundations for your metrics."
 cover: /assets/blog/your-metrics-belong-in-a-system/cover.jpg
+old: true
 original: https://www.eesel.app/blog/your-metrics-belong-in-a-system
 ---
 

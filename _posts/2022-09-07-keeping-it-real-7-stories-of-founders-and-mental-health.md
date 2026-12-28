@@ -2,6 +2,7 @@
 title: "7 stories of founders and mental health"
 description: "We asked some friends to reflect on their startup journey and how it plays with their mental health. They share anecdotes and tips on dealing with the ups and downs."
 cover: /assets/blog/keeping-it-real-7-stories-of-founders-and-mental-health/cover.jpg
+old: true
 original: https://www.eesel.app/blog/keeping-it-real-7-stories-of-founders-and-mental-health
 ---
 

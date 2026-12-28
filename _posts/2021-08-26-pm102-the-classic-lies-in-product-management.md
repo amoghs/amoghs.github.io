@@ -3,6 +3,7 @@ title: "The classic lies in product management"
 description: "Maybe \"ship to learn\" can become a cover for laziness. Maybe research isn't always the answer. Maybe you shouldn't release if you're embarrassed. Absolute 101 product management concepts don't always hold up to real world nuance, and this post covers how our classic learnings can sometimes fail us."
 cover: /assets/blog/pm102-the-classic-lies-in-product-management/cover.jpg
 starred: true
+old: true
 original: https://www.eesel.app/blog/pm102-the-classic-lies-in-product-management
 ---
 
@@ -101,3 +102,6 @@ Pause and get honest with yourself. Good product is a series of good decisions, 
 ## Wrapping up
 
 It's hopefully clear by now that product requires a lot of nuance. Even the most common place product concepts require some level of good judgement with application. The good news is that only you are best placed to make this judgement.
+
+
+P.S. I also made some [silly videos about product managers](/notes/silly-videos-about-product-managers/).

@@ -2,6 +2,7 @@
 title: "How to raise for the first time"
 description: "We recently raised a round for eesel. It was our first time raising and just about everything was new to us. We learnt a few things, and while we're no expert, you may find our learnings handy if you're an early stage startup looking to raise."
 cover: /assets/blog/how-to-raise-for-the-first-time/cover.jpg
+old: true
 original: https://www.eesel.app/blog/how-to-raise-for-the-first-time
 ---
 

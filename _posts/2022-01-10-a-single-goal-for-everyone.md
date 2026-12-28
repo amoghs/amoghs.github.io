@@ -2,6 +2,7 @@
 title: "A single goal for everyone"
 description: "We talk with the founder of June, an early stage startup, about how they think through their vision and strategy, how they set ambitious yet realistic goals, the importance of bringing singular focus for the company, and of course, how June use June."
 cover: /assets/blog/a-single-goal-for-everyone/cover.jpg
+old: true
 original: https://www.eesel.app/blog/a-single-goal-for-everyone
 ---
 

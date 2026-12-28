@@ -2,6 +2,7 @@
 title: "From scribbles to strategy"
 description: "In this post, we chat with JP, a Group Product manager at Contentful, about how he tracks goals with his team, how he approaches strategy, and the importance of guiding principles when making tough decisions."
 cover: /assets/blog/from-scribbles-to-strategy/cover.jpg
+old: true
 original: https://www.eesel.app/blog/from-scribbles-to-strategy
 ---
 

@@ -2,6 +2,7 @@
 title: "A browser made for work"
 description: "It's absolutely ridiculous that you can access the world's information on Google faster than you can access yesterday's meeting notes. Google docs, Jira issues, Tableau dashboards, Loom videos - work is booming in the browser and it's just way too hard to find what you need and do your job."
 cover: /assets/blog/a-browser-made-for-work/cover.jpg
+old: true
 original: https://www.eesel.app/blog/a-browser-made-for-work
 ---
 

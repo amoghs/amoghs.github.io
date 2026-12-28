@@ -2,6 +2,7 @@
 title: "Track your path to default alive"
 description: "Keeping an eye on metrics is weirdly hard. Our default is to check on things ad hoc and raise alarms if things don't look right. When it comes to our startup's vitals, acting on whims leaves us vulnerable to problems and risks death. Here's a simple template you can use to systematically forecast and track progress."
 cover: /assets/blog/track-your-path-to-default-alive/cover.jpg
+old: true
 original: https://www.eesel.app/blog/track-your-path-to-default-alive
 ---
 

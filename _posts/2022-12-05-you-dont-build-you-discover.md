@@ -2,6 +2,7 @@
 title: "You don’t build, you discover"
 description: "While our intuition suggests that good product is created, the most meaningful work we do is actually discovery. We discover the true behaviours of people, the true problems they have, the true state of the product today, the true impact of what we've built. We don't create, but discover the reality as it stands and the reality of how we can help."
 cover: /assets/blog/you-dont-build-you-discover/cover.jpg
+old: true
 original: https://www.eesel.app/blog/you-dont-build-you-discover
 ---
 
