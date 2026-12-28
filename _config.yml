@@ -1,0 +1,10 @@
+title: Amogh Sarda
+url: https://amogh.me
+description: Co-founder and CEO of eesel AI. Improv comedy and surfing.
+permalink: /blog/:title/
+markdown: kramdown
+plugins: [jekyll-feed]
+exclude: [README.md, Gemfile, Gemfile.lock]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
