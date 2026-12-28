@@ -13,12 +13,32 @@ a:hover{text-decoration-color:currentColor}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
 time,.old,.contact{color:var(--soft);font-size:15px}
 
-.photo{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:32px}
+.face{display:block;width:96px;height:96px;border-radius:8px;object-fit:cover;margin-bottom:24px}
+.peek{position:relative}
+.peek img{position:absolute;left:0;bottom:calc(100% + 8px);width:280px;max-width:none;height:auto;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.18);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .15s,transform .15s,visibility .15s;pointer-events:none}
+@media(hover:hover){.peek:hover img{opacity:1;visibility:visible;transform:none}}
+.peek:focus-visible img{opacity:1;visibility:visible;transform:none}
+@media(hover:none){.peek img{display:none}}
 .home{padding-top:80px}
 .home h1{margin-bottom:24px}
 .home p{margin-bottom:22px}
 nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:30px}
 nav a{text-decoration-color:currentColor}
+button{font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer}
+nav button{padding:0;border:0;background:none;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+#contact{width:min(420px,calc(100vw - 32px));padding:0;border:0;border-radius:14px;color:inherit;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+#contact::backdrop{background:rgba(0,0,0,.35)}
+#contact form{position:relative;display:grid;gap:10px;justify-items:start;padding:22px}
+#contact h2{font-size:17px;margin:0 0 4px}
+#contact .close{position:absolute;top:13px;right:13px;width:40px;height:40px;padding:0;border:0;background:none;color:var(--soft);font-size:24px;line-height:1}
+#contact .close:hover{color:var(--ink)}
+#contact input,#contact textarea{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit;font:inherit;letter-spacing:inherit;resize:vertical}
+#contact input:focus,#contact textarea:focus{outline:0;border-color:var(--ink)}
+#contact .send{padding:7px 16px;border:0;border-radius:8px;background:var(--ink);color:#fff}
+#contact .send:disabled{opacity:.5}
+#contact p{margin:0;color:var(--soft);font-size:15px}
+#contact p:empty,#contact .trap{display:none}
 
 .page{padding-top:80px}
 .page header{margin-bottom:28px}
@@ -68,6 +88,7 @@ nav a{text-decoration-color:currentColor}
   .posts time{grid-area:2/2;margin-left:0;font-size:13px}
   .page{padding-top:40px}
   .home{padding-top:24px}
+  nav{column-gap:16px}
   .back{position:static;margin:0 0 10px -6px}
   .role{display:block}
   .role>span{display:block}

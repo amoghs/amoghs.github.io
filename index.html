@@ -1,18 +1,58 @@
 ---
 layout: default
+contact_form:
 ---
 <main class="home">
-<img class="photo" src="/assets/surfing.jpg?v=2" alt="Amogh surfing an orange board on a breaking wave below sea cliffs" width="1600" height="1000">
+<img class="face" src="/assets/amogh.jpg" alt="Amogh smiling" width="96" height="96">
 <h1>Amogh Sarda</h1>
 <p>Hey! I’m the co-founder and CEO of <a href="https://eesel.ai">eesel AI</a>. We build AI customer service agents. We’ve gone from zero to $1M+ in annual recurring revenue, and became profitable in two years.</p>
 <p>AI pretty much runs the shop at eesel, with only a thin human layer. I’ve been experiencing <a href="https://gradual-disempowerment.ai">gradual disempowerment</a> first hand: at each step it feels like we have no choice but to hand over more control to the AI.</p>
 <p>So I’m now transitioning into AI safety to play my part in making sure things end well for humanity.</p>
 <p>Before this I built <a href="https://eesel.app">eesel.app</a>, a search across all your work apps, and was a product manager at Intercom and Atlassian.</p>
-<p>I’m from Australia and live in New York. I love improv comedy and surfing.</p>
+<p>I’m from Australia and live in New York. I love improv comedy and <a class="peek" href="/assets/surfing.jpg">surfing<img src="/assets/surfing-small.jpg" alt="" width="960" height="600"></a>.</p>
 <nav>
 <a href="/notes/">Notes</a>
 <a href="/resume/">Resume</a>
 <a href="https://x.com/amoghito">X</a>
 <a href="https://www.linkedin.com/in/amoghsarda/">LinkedIn</a>
+{% if page.contact_form %}<button type="button" aria-haspopup="dialog">Contact</button>{% endif %}
 </nav>
+{% if page.contact_form %}
+<dialog id="contact" aria-labelledby="contact-title">
+<form action="{{ page.contact_form }}" method="post">
+<h2 id="contact-title">Say hi</h2>
+<button class="close" type="button" aria-label="Close">×</button>
+<input type="email" name="email" placeholder="Your email" aria-label="Your email" autocomplete="email" required>
+<textarea name="message" rows="4" placeholder="Your message" aria-label="Your message" required></textarea>
+<input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="send">Send</button>
+<p role="status"></p>
+</form>
+</dialog>
+<script>
+{
+  const dialog = document.getElementById('contact'), form = dialog.querySelector('form')
+  const send = form.querySelector('.send'), status = form.querySelector('p')
+  document.querySelector('nav button').onclick = () => {
+    status.textContent = ''
+    dialog.showModal()
+    form.email.focus()
+  }
+  form.querySelector('.close').onclick = () => dialog.close()
+  dialog.onmousedown = e => { if (e.target === dialog) dialog.close() }
+  form.onsubmit = async e => {
+    e.preventDefault()
+    send.disabled = true
+    status.textContent = 'Sending…'
+    let ok = false
+    try {
+      ok = (await (await fetch(form.action, {method: 'POST', body: new URLSearchParams(new FormData(form))})).json()).ok
+    } catch {}
+    send.disabled = false
+    if (ok) form.reset()
+    status.textContent = ok ? 'Got it, thanks!' : 'That didn’t send. Please try again, or message me on LinkedIn.'
+  }
+}
+</script>
+{% endif %}
 </main>
