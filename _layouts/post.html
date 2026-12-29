@@ -8,3 +8,20 @@ back: /notes/
 {% if page.original %}{{ page.description | markdownify }}{% endif %}
 {{ content }}
 </article>
+{% if page.toc %}<nav class="toc" aria-label="Contents"></nav>
+<script>
+(() => {
+  const toc = document.querySelector('.toc'), heads = [...document.querySelectorAll('.prose h2')];
+  const links = heads.map(h => {
+    const a = document.createElement('a');
+    a.href = '#' + h.id; a.textContent = h.textContent;
+    return toc.appendChild(a);
+  });
+  const mark = () => {
+    let n = heads.findLastIndex(h => h.getBoundingClientRect().top < innerHeight / 3);
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) n = heads.length - 1;
+    links.forEach((a, i) => i === n ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  };
+  addEventListener('scroll', mark, { passive: true }); addEventListener('resize', mark); mark();
+})();
+</script>{% endif %}

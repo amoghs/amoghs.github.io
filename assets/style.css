@@ -96,3 +96,26 @@ button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radi
 @media(max-width:400px){
   .posts li{font-size:14.5px;letter-spacing:-.022em}
 }
+
+/* posts: wider column, tighter paragraphs, media, rulers */
+main:has(>.prose){max-width:688px}
+@media(min-width:661px) and (max-width:720px){main:has(>.prose){max-width:640px}}
+.prose p{margin-bottom:1.1em}
+.prose blockquote{margin:1.1em 0}
+.prose blockquote>:last-child,.prose blockquote li:last-child{margin-bottom:0}
+.demo{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.prose p:has(>img:only-child),.prose .video,.prose .demo{margin:1.6em 0}
+.prose hr{border:0;border-top:1px solid var(--line);margin:3em 0}
+.prose hr+h2{margin-top:0}
+.prose h2{scroll-margin-top:32px}
+
+/* contents list, for posts with toc: true */
+.toc{display:none}
+@media(min-width:1200px){
+.toc{display:block;position:fixed;top:96px;left:max(24px,calc(50% - 600px));width:192px;margin:0;max-height:calc(100vh - 120px);overflow:auto;font-size:13px;line-height:1.4}
+.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;transition:color .15s}
+.toc a:hover,.toc a[aria-current]{color:var(--ink)}
+}
+body:has(.toc) .prose h2{margin:3em 0 .6em}
+body:has(.toc) .prose hr{margin:3.4em 0}
+body:has(.toc) .prose hr+h2{margin-top:0}
