@@ -3,6 +3,8 @@ url: https://amogh.me
 description: Co-founder and CEO of eesel AI. Improv comedy and surfing.
 permalink: /notes/:title/
 markdown: kramdown
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
 plugins: [jekyll-feed]
 exclude: [README.md, Gemfile, Gemfile.lock]
 defaults:
