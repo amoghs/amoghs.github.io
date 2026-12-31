@@ -20,4 +20,4 @@ It shows up at `/notes/some-slug/`. Posts with an `original:` link are the old e
 
 **Old notes:** `old: true` adds the "An old one" line at the top. For a video, copy the `<video class="reel">` tag from the silly videos note.
 
-**Star a favourite:** add `starred: true` to the note's front matter.
+**Star a favourite:** add `starred: true` to the note's front matter, and it moves to the favourites section at the top of the blog page.

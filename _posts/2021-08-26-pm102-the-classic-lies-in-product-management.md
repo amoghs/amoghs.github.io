@@ -2,7 +2,6 @@
 title: "The classic lies in product management"
 description: "Maybe \"ship to learn\" can become a cover for laziness. Maybe research isn't always the answer. Maybe you shouldn't release if you're embarrassed. Absolute 101 product management concepts don't always hold up to real world nuance, and this post covers how our classic learnings can sometimes fail us."
 cover: /assets/blog/pm102-the-classic-lies-in-product-management/cover.jpg
-starred: true
 old: true
 original: https://www.eesel.app/blog/pm102-the-classic-lies-in-product-management
 ---

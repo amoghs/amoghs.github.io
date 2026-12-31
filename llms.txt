@@ -15,11 +15,11 @@ This is Amogh's personal site. Every page is plain HTML with the full text in it
 - [LinkedIn](https://www.linkedin.com/in/amoghsarda/)
 - [X](https://x.com/amoghito)
 
-## Notes
+## Blog
 
 {% for p in site.posts %}{% unless p.old %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
 {% endunless %}{% endfor %}
-## Older notes, from the eesel.app days
+## Older posts, from the eesel.app days
 
 {% for p in site.posts %}{% if p.old %}- [{{ p.title }}]({{ p.url | absolute_url }}) ({{ p.date | date: "%Y" }}): {{ p.description }}
 {% endif %}{% endfor %}
