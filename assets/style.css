@@ -65,6 +65,7 @@ button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radi
 .prose ul,.prose ol{margin:0 0 1.5em;padding-left:1.2em}
 .prose li{margin-bottom:.35em}
 .prose li p{margin-bottom:.4em}
+.prose li>ul,.prose li>ol{margin:.35em 0 0}
 .prose img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:6px}
 .prose img+em,.prose img+br+em{display:block;margin-top:10px;color:var(--soft);font-size:14px}
 .prose blockquote{margin:0 0 1.5em;padding-left:18px;border-left:2px solid var(--line);color:#3f3f46}
