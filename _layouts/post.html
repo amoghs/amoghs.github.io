@@ -4,7 +4,7 @@ back: /notes/
 ---
 {% if page.original %}<p class="old">An old one, from when I was building eesel.app. Originally on the <a href="{{ page.original }}">eesel blog</a>.</p>{% elsif page.old %}<p class="old">An old one, from when I was building eesel.app.</p>{% endif %}
 {% if page.cover and page.hide_cover != true %}<img class="cover" src="{{ page.cover }}" alt="" width="1400" height="788">{% endif %}
-<article class="prose">
+<article class="prose{% if page.small %} small{% endif %}">
 {% if page.original %}{{ page.description | markdownify }}{% endif %}
 {{ content }}
 </article>

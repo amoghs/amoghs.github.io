@@ -123,3 +123,8 @@ main:has(>.prose){max-width:688px}
 body:has(.toc) .prose h2{margin:3em 0 .6em}
 body:has(.toc) .prose hr{margin:3.4em 0}
 body:has(.toc) .prose hr+h2{margin-top:0}
+/* small: long nested notes, smaller text and a wider column */
+.small{font-size:15px;line-height:1.55}
+.small li{margin-bottom:.3em}
+.small p:has(>strong:only-child){margin:1.6em 0 .5em}
+@media(min-width:721px){main:has(>.small){max-width:760px}}
